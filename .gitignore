@@ -1,0 +1,79 @@
+﻿################################################################################
+# .gitignore for .NET / C# projects
+################################################################################
+
+# Build output
+bin/
+obj/
+out/
+
+# Visual Studio artifacts
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# ReSharper / Rider
+_ReSharper*/
+*.DotSettings.user
+*.resharper
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# .NET publish output
+publish/
+**/publish/
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage*/
+.coverage/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+T:\TEMP\*.txt
+
+# OS-specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# dotnet tool manifest local settings
+.config/dotnet-tools.json
+
+# Dump files (never commit .dmp files — they can be gigabytes and contain sensitive memory)
+*.dmp
+*.DMP
+*.mdmp
+
+# Symbol cache
+*.pdb
+symbols/
+
+# IDE specific
+*.ncb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.opendb
+.idea/
+*.iml
